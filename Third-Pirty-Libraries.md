@@ -9,3 +9,4 @@ If you create a new library, please notify @a-know with this repository's issue.
 - [gainings/pixela-go-client](https://github.com/gainings/pixela-go-client)
 - [mottox2/pixela-node](https://mottox2.com/posts/223)
 - [yamash723/pixelast](https://github.com/yamash723/pixelast)
+- [otoyo/pixela_ex](https://github.com/otoyo/pixela_ex)
