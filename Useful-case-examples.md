@@ -4,3 +4,6 @@ This page introduces convenient and interesting case examples using Pixela.
 - [in Japanese] [Pixela で飲酒杯数を草を生やして記録する (Android のウィジェットボタンをタップして) - あじーん-0.0.2-SNAPSHOT](http://nishikawasasaki.hatenablog.com/entry/2018/10/15/172832)
 - [in Japanese] [Pixela をSlackにつないで遊んでみた - 大好き！にちようび](http://daisuki.nichiyoubi.land/entry/2018/10/16/134123)
 - [in Japanese] [Pixela で KUSO を生やす](https://blog.hotolab.net/entry/pixela-poo)
+- [in Japanese] [Pixelaで自分のツイート数を草化した](https://sue445.hatenablog.com/entry/2018/10/21/112107)
+- [in Japanese] [Serverless + PixelaでMackerelのアラートで草生やしてみた](https://blog.tukae.lu/entry/2018/10/21/sls-mackerel-alert-with-pixela)
+- [in Japanese] [『IFTTT』から『Pixela』を利用する](https://takapiko.hatenablog.com/entry/2018/10/21/140504)
