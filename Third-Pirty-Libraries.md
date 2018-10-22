@@ -10,3 +10,5 @@ If you create a new library, please notify @a-know with this repository's issue.
 - [mottox2/pixela-node](https://github.com/mottox2/pixela-node)
 - [yamash723/pixelast](https://github.com/yamash723/pixelast)
 - [otoyo/pixela_ex](https://github.com/otoyo/pixela_ex)
+- [jagijagijag1/pixela-dashboard](https://github.com/jagijagijag1/pixela-dashboard)
+- [heavenshell/py-pixela](https://github.com/heavenshell/py-pixela)
