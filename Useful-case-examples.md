@@ -9,3 +9,4 @@ This page introduces convenient and interesting case examples using Pixela.
 - [in Japanese] [『IFTTT』から『Pixela』を利用する](https://takapiko.hatenablog.com/entry/2018/10/21/140504)
 - [in Japanese] [Pixela の更新で IFTTT 連携できるようになったので Google Home から飲酒記録できるようにした](http://nishikawasasaki.hatenablog.com/entry/2018/10/21/223016)
 - [in Japanese] [PixelaでTweet数を計測する](https://chiastolite.hatenablog.com/entry/2018/10/21/224125)
+- [in Japanese] [サービスのアラート発生状況をMackerelとPixelaで（ゆるふわに）可視化する](https://blog.a-know.me/entry/2018/10/25/095630)
