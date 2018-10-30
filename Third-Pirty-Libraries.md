@@ -13,3 +13,4 @@ If you create a new library, please notify @a-know with this repository's issue.
 - [jagijagijag1/pixela-dashboard](https://github.com/jagijagijag1/pixela-dashboard)
 - [heavenshell/py-pixela](https://github.com/heavenshell/py-pixela)
 - [ariarijp/phpixela](https://github.com/ariarijp/phpixela)
+- [s-ichikawa/piql](https://github.com/s-ichikawa/piql)
