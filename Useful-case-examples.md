@@ -11,3 +11,5 @@ This page introduces convenient and interesting case examples using Pixela.
 - [in Japanese] [PixelaでTweet数を計測する](https://chiastolite.hatenablog.com/entry/2018/10/21/224125)
 - [in Japanese] [サービスのアラート発生状況をMackerelとPixelaで（ゆるふわに）可視化する](https://blog.a-know.me/entry/2018/10/25/095630)
 - [in Japanese] [Pixela をレガシーなカウンターにした](https://koudenpa.hatenablog.com/entry/2018/10/27/011656)
+- [in Japanese] [生存状況グラフを設置した](https://written-1natsu.hatenablog.com/entry/2018/11/01/181943)
+- [in Japanese] [Pixelaを使って生存記録をつけている](https://tech-1natsu.hatenablog.com/entry/2018/11/01/181154)
