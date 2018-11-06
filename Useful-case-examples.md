@@ -14,3 +14,4 @@ This page introduces convenient and interesting case examples using Pixela.
 - [in Japanese] [生存状況グラフを設置した](https://written-1natsu.hatenablog.com/entry/2018/11/01/181943)
 - [in Japanese] [Pixelaを使って生存記録をつけている](https://tech-1natsu.hatenablog.com/entry/2018/11/01/181154)
 - [in Japanese] [SORACOM LTE-M Buttonで飲酒をPixelaに記録する](https://blog.sushi.money/entry/2018/11/02/200828)
+- [in Japanese] [Spreadsheet に送信したスピードキュービングの記録を Slack や Pixela に連携する](https://motemen.hatenablog.com/entry/2018/11/futimer-spreadsheet-scripts)
