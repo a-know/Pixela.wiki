@@ -16,3 +16,4 @@ This page introduces convenient and interesting case examples using Pixela.
 - [in Japanese] [SORACOM LTE-M Buttonで飲酒をPixelaに記録する](https://blog.sushi.money/entry/2018/11/02/200828)
 - [in Japanese] [Spreadsheet に送信したスピードキュービングの記録を Slack や Pixela に連携する](https://motemen.hatenablog.com/entry/2018/11/futimer-spreadsheet-scripts)
 - [in Japanese] [pixela-marqueeを作った話](http://blog.livedoor.jp/ryosms/archives/9219458.html)
+- [in Japanese] [Togglの記録をServerless + Pixelaで草化](https://qiita.com/jagijagijag1/items/da81d18f0d0b4925cefa)
