@@ -25,7 +25,7 @@ In any case, the user can not assign or lend the user ID and the authentication 
 The Service Provider may delete the User's name and authentication token, and prohibit the use of the Services in respect of a certain registered User when the Service Provider deems necessary.
 
 ## Article 4 (Handling of Usage Information)
-The date and time, access target, access origin IP address, and UserAgent, etc., when the Web API provided by the Service is accessed (hereinafter “Usage Information”) is automatically logged and acquired by the infrastructure service (Google Cloud Platform, Tokyo Region) that is used to provide the Service that is provided by the Service Provider.
+The date and time, access target, access origin IP address, and UserAgent, etc., when the Web API provided by the Service is accessed (hereinafter “Usage Information”) is automatically logged and acquired by the infrastructure service (Google Cloud Platform, Tokyo Region and Amazon Web Services, Tokyo Region) that is used to provide the Service that is provided by the Service Provider.
 
 This Usage Information may be used for statistical analysis on usage of the Service, reference for improving services, survey and investigation of system failure and unauthorized access. 
 The work is done in Japan, using the management functions provided by infrastructure services.
@@ -124,4 +124,5 @@ These Terms of Use shall be governed by the laws of Japan, and all the disputes 
 The original text of these Terms of Use are in Japanese. Translations in other languages are provided solely for the convenience of the User and only Japanese version shall be legally binding between the User and the Service Provider.
 
 ## Records
+- Updated on Nov 15, 2018
 - Established on Oct 14, 2018
