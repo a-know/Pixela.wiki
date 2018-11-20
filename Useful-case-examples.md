@@ -21,3 +21,4 @@ This page introduces convenient and interesting case examples using Pixela.
 - [in Japanese] [【look-pixela】草をはやせるAPIのPixelaをシェア出来るサービスを作った](https://blog.zoe.tools/entry/2018/11/15/205811)
 - [in Japanese] [pixela-lettersを作った（作ってる）話](http://blog.livedoor.jp/ryosms/archives/9222708.html)
 - [in Japanese] [Pixela で飲酒のログをつけ始めた](https://ravelll.hatenadiary.jp/entry/2018/11/18/221749)
+- [in Japanese] [はてなブログに Pixela グラフを埋め込んで、さらにツールチップを表示させる方法](https://blog.a-know.me/entry/2018/11/20/220257)
