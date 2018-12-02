@@ -25,3 +25,4 @@ This page introduces convenient and interesting case examples using Pixela.
 - [in Japanese] [💨呼吸時間の記録](https://mzp.hatenablog.com/entry/2018/11/25/123931)
 - [in Japanese] [Pixelaで岡山を実装した](http://blog.livedoor.jp/ryosms/archives/9230294.html)
 - [in Japanese] ["あとで読む"をPixelaで可視化](https://jagijagijag1.qrunch.io/entries/1wk9NVnjfsCfaoZS)
+- [in Japanese] [PixelaでSlackにおける自分の発言数を記録する](http://hideack.hatenablog.com/entry/2018/12/02/203000)
