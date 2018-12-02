@@ -23,3 +23,4 @@ This page introduces convenient and interesting case examples using Pixela.
 - [in Japanese] [Pixela で飲酒のログをつけ始めた](https://ravelll.hatenadiary.jp/entry/2018/11/18/221749)
 - [in Japanese] [はてなブログに Pixela グラフを埋め込んで、さらにツールチップを表示させる方法](https://blog.a-know.me/entry/2018/11/20/220257)
 - [in Japanese] [💨呼吸時間の記録](https://mzp.hatenablog.com/entry/2018/11/25/123931)
+- [in Japanese] [Pixelaで岡山を実装した](http://blog.livedoor.jp/ryosms/archives/9230294.html)
