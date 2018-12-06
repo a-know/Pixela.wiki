@@ -1,30 +1,37 @@
 This page introduces convenient and interesting case examples using Pixela.
 
-- [in Japanese] [Pixela のグラフを Redash で可視化する - ariarijp’s blog](http://ariarijp.hatenablog.com/entry/2018/10/15/134733)
+## Posting method
 - [in Japanese] [Pixela で飲酒杯数を草を生やして記録する (Android のウィジェットボタンをタップして) - あじーん-0.0.2-SNAPSHOT](http://nishikawasasaki.hatenablog.com/entry/2018/10/15/172832)
 - [in Japanese] [Pixela をSlackにつないで遊んでみた - 大好き！にちようび](http://daisuki.nichiyoubi.land/entry/2018/10/16/134123) ([Presentation](https://speakerdeck.com/o0h/about-pixela-bot))
-- [in Japanese] [Pixela で KUSO を生やす](https://blog.hotolab.net/entry/pixela-poo)
-- [in Japanese] [Pixelaで自分のツイート数を草化した](https://sue445.hatenablog.com/entry/2018/10/21/112107)
 - [in Japanese] [Serverless + PixelaでMackerelのアラートで草生やしてみた](https://blog.tukae.lu/entry/2018/10/21/sls-mackerel-alert-with-pixela)
 - [in Japanese] [『IFTTT』から『Pixela』を利用する](https://takapiko.hatenablog.com/entry/2018/10/21/140504)
 - [in Japanese] [Pixela の更新で IFTTT 連携できるようになったので Google Home から飲酒記録できるようにした](http://nishikawasasaki.hatenablog.com/entry/2018/10/21/223016)
 - [in Japanese] [PixelaでTweet数を計測する](https://chiastolite.hatenablog.com/entry/2018/10/21/224125)
+- [in Japanese] [SORACOM LTE-M Buttonで飲酒をPixelaに記録する](https://blog.sushi.money/entry/2018/11/02/200828)
+- [in Japanese] [Spreadsheet に送信したスピードキュービングの記録を Slack や Pixela に連携する](https://motemen.hatenablog.com/entry/2018/11/futimer-spreadsheet-scripts)
+- [in Japanese] [Togglの記録をServerless + Pixelaで草化](https://qiita.com/jagijagijag1/items/da81d18f0d0b4925cefa)
+- [in Japanese] [PixelaでSlackにおける自分の発言数を記録する](http://hideack.hatenablog.com/entry/2018/12/02/203000)
+
+## Viewing method, Appearance
+- [in Japanese] [【look-pixela】草をはやせるAPIのPixelaをシェア出来るサービスを作った](https://blog.zoe.tools/entry/2018/11/15/205811)
+- [in Japanese] [はてなブログに Pixela グラフを埋め込んで、さらにツールチップを表示させる方法](https://blog.a-know.me/entry/2018/11/20/220257)
+
+## Collaboration
+- [in Japanese] [Pixela のグラフを Redash で可視化する - ariarijp’s blog](http://ariarijp.hatenablog.com/entry/2018/10/15/134733)
+
+## Visualization theme
+- [in Japanese] [Pixela で KUSO を生やす](https://blog.hotolab.net/entry/pixela-poo)
+- [in Japanese] [Pixelaで自分のツイート数を草化した](https://sue445.hatenablog.com/entry/2018/10/21/112107)
 - [in Japanese] [サービスのアラート発生状況をMackerelとPixelaで（ゆるふわに）可視化する](https://blog.a-know.me/entry/2018/10/25/095630)
 - [in Japanese] [Pixela をレガシーなカウンターにした](https://koudenpa.hatenablog.com/entry/2018/10/27/011656)
 - [in Japanese] [生存状況グラフを設置した](https://written-1natsu.hatenablog.com/entry/2018/11/01/181943)
 - [in Japanese] [Pixelaを使って生存記録をつけている](https://tech-1natsu.hatenablog.com/entry/2018/11/01/181154)
-- [in Japanese] [SORACOM LTE-M Buttonで飲酒をPixelaに記録する](https://blog.sushi.money/entry/2018/11/02/200828)
-- [in Japanese] [Spreadsheet に送信したスピードキュービングの記録を Slack や Pixela に連携する](https://motemen.hatenablog.com/entry/2018/11/futimer-spreadsheet-scripts)
 - [in Japanese] [pixela-marqueeを作った話](http://blog.livedoor.jp/ryosms/archives/9219458.html)
-- [in Japanese] [Togglの記録をServerless + Pixelaで草化](https://qiita.com/jagijagijag1/items/da81d18f0d0b4925cefa)
 - [in Japanese] [Pixelaを使ってGitHub Wikiの芝を生やした](https://wifeofvillon.hatenablog.com/entry/2018/11/14/140607)
-- [in Japanese] [【look-pixela】草をはやせるAPIのPixelaをシェア出来るサービスを作った](https://blog.zoe.tools/entry/2018/11/15/205811)
 - [in Japanese] [pixela-lettersを作った（作ってる）話](http://blog.livedoor.jp/ryosms/archives/9222708.html)
 - [in Japanese] [Pixela で飲酒のログをつけ始めた](https://ravelll.hatenadiary.jp/entry/2018/11/18/221749)
-- [in Japanese] [はてなブログに Pixela グラフを埋め込んで、さらにツールチップを表示させる方法](https://blog.a-know.me/entry/2018/11/20/220257)
 - [in Japanese] [💨呼吸時間の記録](https://mzp.hatenablog.com/entry/2018/11/25/123931)
 - [in Japanese] [Pixelaで岡山を実装した](http://blog.livedoor.jp/ryosms/archives/9230294.html)
 - [in Japanese] ["あとで読む"をPixelaで可視化](https://jagijagijag1.qrunch.io/entries/1wk9NVnjfsCfaoZS)
-- [in Japanese] [PixelaでSlackにおける自分の発言数を記録する](http://hideack.hatenablog.com/entry/2018/12/02/203000)
 - [in Japanese] [Backlogのダッシュボードに草を生やす #Backlog #Pixela](https://inet-engineer.hatenablog.com/entry/2018/12/05/100000)
 - [in Japanese] [Pixelaでesaのkusaを生やす](https://sue445.hatenablog.com/entry/2018/12/06/111927)
