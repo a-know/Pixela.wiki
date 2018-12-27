@@ -17,3 +17,4 @@ If you create a new library, please notify @a-know with this repository's issue.
 - [kakkun61/pixela-client-haskell](https://github.com/kakkun61/pixela-client-haskell)
 - [ryosms/pixela-marquee](https://github.com/ryosms/pixela-marquee)
 - [makowis/pixela-gui](https://github.com/makowis/pixela-gui)
+- [ryosms/pixela2img](https://github.com/ryosms/pixela2img)
