@@ -37,3 +37,4 @@ This page introduces convenient and interesting case examples using Pixela.
 - [in Japanese] ["あとで読む"をPixelaで可視化](https://jagijagijag1.qrunch.io/entries/1wk9NVnjfsCfaoZS)
 - [in Japanese] [Backlogのダッシュボードに草を生やす #Backlog #Pixela](https://inet-engineer.hatenablog.com/entry/2018/12/05/100000)
 - [in Japanese] [Pixelaでesaのkusaを生やす](https://sue445.hatenablog.com/entry/2018/12/06/111927)
+- [in Japanese] [SFC修行の様子をpixelaで可視化してみた](https://papix.hatenablog.jp/entry/2019/01/04/191721)
