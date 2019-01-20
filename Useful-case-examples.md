@@ -11,6 +11,7 @@ This page introduces convenient and interesting case examples using Pixela.
 - [in Japanese] [Spreadsheet に送信したスピードキュービングの記録を Slack や Pixela に連携する](https://motemen.hatenablog.com/entry/2018/11/futimer-spreadsheet-scripts)
 - [in Japanese] [Togglの記録をServerless + Pixelaで草化](https://qiita.com/jagijagijag1/items/da81d18f0d0b4925cefa)
 - [in Japanese] [PixelaでSlackにおける自分の発言数を記録する](http://hideack.hatenablog.com/entry/2018/12/02/203000)
+- [in Japanese] [Pixela と Azure Functions で日々の SNS への投稿数を記録したい](https://mikazuki.hatenablog.jp/entry/2019/01/20/212203)
 
 ## Viewing method, Appearance
 - [in Japanese] [【look-pixela】草をはやせるAPIのPixelaをシェア出来るサービスを作った](https://blog.zoe.tools/entry/2018/11/15/205811)
