@@ -18,3 +18,4 @@ If you create a new library, please notify @a-know with this repository's issue.
 - [ryosms/pixela-marquee](https://github.com/ryosms/pixela-marquee)
 - [makowis/pixela-gui](https://github.com/makowis/pixela-gui)
 - [ryosms/pixela2img](https://github.com/ryosms/pixela2img)
+- [mika-f/Pixela](https://github.com/mika-f/Pixela)
