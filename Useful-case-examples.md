@@ -1,5 +1,7 @@
 This page introduces convenient and interesting case examples using Pixela.
 
+If you publish blog etc. about your usecase, please contact [@a_know](https://twitter.com/a_know) or notify @a-know with this repository's issue. I will give you Official Goods　([About (in Japanese)](https://blog.a-know.me/entry/2019/01/20/103046))!
+
 ## Posting method
 - [in Japanese] [Pixela で飲酒杯数を草を生やして記録する (Android のウィジェットボタンをタップして) - あじーん-0.0.2-SNAPSHOT](http://nishikawasasaki.hatenablog.com/entry/2018/10/15/172832)
 - [in Japanese] [Pixela をSlackにつないで遊んでみた - 大好き！にちようび](http://daisuki.nichiyoubi.land/entry/2018/10/16/134123) ([Presentation](https://speakerdeck.com/o0h/about-pixela-bot))
