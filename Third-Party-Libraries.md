@@ -19,3 +19,4 @@ If you create a new library, please notify @a-know with this repository's issue.
 - [makowis/pixela-gui](https://github.com/makowis/pixela-gui)
 - [ryosms/pixela2img](https://github.com/ryosms/pixela2img)
 - [mika-f/Pixela](https://github.com/mika-f/Pixela)
+- [mike-neck/pixela-java-client](https://github.com/mike-neck/pixela-java-client)
