@@ -1,5 +1,5 @@
 This page introduces the libraries that the user made to make use of Pixela API conveniently.
-If you create a new library, please notify @a-know with this repository's issue.
+If you create a new library, please contact [@a_know](https://twitter.com/a_know) or notify @a-know with this repository's issue. I will give you Official Goods　([About (in Japanese)](https://blog.a-know.me/entry/2019/01/20/103046))!
 
 ## Libraries
 - [mattn/vim-pixela](https://github.com/mattn/vim-pixela)
