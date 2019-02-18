@@ -16,6 +16,7 @@ If you publish blog etc. about your usecase, please contact [@a_know](https://tw
 - [in Japanese] [Pixela と Azure Functions で日々の SNS への投稿数を記録したい](https://mikazuki.hatenablog.jp/entry/2019/01/20/212203)
 - [in Japanese] [Pixela の Java クライアントを書いてみた](https://mike-neck.hatenadiary.com/entry/pixela-java-client)
 - [in Japanese] [Pixelaに日記を書いてる話](http://ryosms.livedoor.blog/archives/9263411.html)
+- [in Japanese] [Travis CIのビルド終了後にPixelaで草を生やす](https://sue445.hatenablog.com/entry/2019/02/18/235444)
 
 ## Viewing method, Appearance
 - [in Japanese] [【look-pixela】草をはやせるAPIのPixelaをシェア出来るサービスを作った](https://blog.zoe.tools/entry/2018/11/15/205811)
@@ -45,3 +46,4 @@ If you publish blog etc. about your usecase, please contact [@a_know](https://tw
 - [in Japanese] [Backlogのダッシュボードに草を生やす #Backlog #Pixela](https://inet-engineer.hatenablog.com/entry/2018/12/05/100000)
 - [in Japanese] [Pixelaでesaのkusaを生やす](https://sue445.hatenablog.com/entry/2018/12/06/111927)
 - [in Japanese] [SFC修行の様子をpixelaで可視化してみた](https://papix.hatenablog.jp/entry/2019/01/04/191721)
+- [in Japanese] [pixela-java-client の version 0.2 を maven repository にリリースしました](https://mike-neck.hatenadiary.com/entry/2019/02/18/080000)
