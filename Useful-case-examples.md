@@ -18,6 +18,7 @@ If you publish blog etc. about your usecase, please contact [@a_know](https://tw
 - [in Japanese] [Pixelaに日記を書いてる話](http://ryosms.livedoor.blog/archives/9263411.html)
 - [in Japanese] [Travis CIのビルド終了後にPixelaで草を生やす](https://sue445.hatenablog.com/entry/2019/02/18/235444)
 - [in Japanese] [NetlifyでdeployされたらPixelaに草を生やす](http://ryosms.livedoor.blog/archives/9270986.html)
+- [in Japanese] [Pull RequestがきたらGitHub Actions経由でPixelaに草を生やす](http://ryosms.livedoor.blog/archives/9272516.html)
 
 ## Viewing method, Appearance
 - [in Japanese] [【look-pixela】草をはやせるAPIのPixelaをシェア出来るサービスを作った](https://blog.zoe.tools/entry/2018/11/15/205811)
