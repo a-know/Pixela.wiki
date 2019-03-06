@@ -22,3 +22,4 @@ If you create a new library, please contact [@a_know](https://twitter.com/a_know
 - [mike-neck/pixela-java-client](https://github.com/mike-neck/pixela-java-client)
 - [wktk/pixela-electricity](https://github.com/wktk/pixela-electricity)
 - [tsmsogn/Pixela](https://github.com/tsmsogn/Pixela/)
+- [WebService::Pixela](https://metacpan.org/release/ANATOFUZ/WebService-Pixela-0.01)
