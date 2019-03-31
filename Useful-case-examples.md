@@ -51,3 +51,4 @@ If you publish blog etc. about your usecase, please contact [@a_know](https://tw
 - [in Japanese] [Pixelaでesaのkusaを生やす](https://sue445.hatenablog.com/entry/2018/12/06/111927)
 - [in Japanese] [SFC修行の様子をpixelaで可視化してみた](https://papix.hatenablog.jp/entry/2019/01/04/191721)
 - [in Japanese] [pixela-java-client の version 0.2 を maven repository にリリースしました](https://mike-neck.hatenadiary.com/entry/2019/02/18/080000)
+- [in Japanese] [Pixelaで乃木坂46のモバメを可視化する](https://kikutaro777.hatenablog.com/entry/2019/03/31/211649)
