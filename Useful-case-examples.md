@@ -33,6 +33,7 @@ If you publish blog etc. about your usecase, please contact [@a_know](https://tw
 - [in Japanese] [Pixelaの草をドットアートに変換する](https://wordijp.qrunch.io/entries/uUCDgSOLRwHJnON2)
 - [in Japanese] [最高のアクセスカウンターソリューションができたよー！](https://blog.a-know.me/entry/2019/01/30/225550)
 - [in Japanese] [pixelaアクセスカウンターウィジェット自作してこのhugoブログに設置](https://hoshinotsuyoshi.com/post/set_my_original_pixela_counter/)
+- [in Japanese] [Pixelaを使ってはてなブログにPV数の草を生やしてみた](https://uepon.hatenadiary.com/entry/2019/04/21/150323)
 
 ## Visualization theme
 - [in Japanese] [Pixela で KUSO を生やす](https://blog.hotolab.net/entry/pixela-poo)
