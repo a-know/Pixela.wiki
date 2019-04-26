@@ -22,6 +22,7 @@ If you publish blog etc. about your usecase, please contact [@a_know](https://tw
 - [in Japanese] [emergeしたら草を生やす](https://diary.shu-cream.net/2019/02/22/grass-grass-grass.html)
 - [in Japanese] ["草APIサービス" Pixela のコマンドラインツールを作ったので、OSごとのインストール・使い方を書きます！](https://blog.a-know.me/entry/2019/02/24/214142)
 - [in Japanese] ["草APIサービス" Pixela の Google Apps Script ライブラリを作成しました](http://noissefnoc.hateblo.jp/entry/2019/04/08/190000)
+- [in Japanese] [GitHubに草を生やすようにアウトプットを可視化するツールを作成している話](http://midori5.hatenablog.com/entry/2019/04/26/200719)
 
 ## Viewing method, Appearance
 - [in Japanese] [【look-pixela】草をはやせるAPIのPixelaをシェア出来るサービスを作った](https://blog.zoe.tools/entry/2018/11/15/205811)
