@@ -1,3 +1,54 @@
 Japanese versions is [here](https://github.com/a-know/Pixela/wiki/Patreon-%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6-Pixela-%E3%82%92%E6%94%AF%E6%8F%B4%E3%81%99%E3%82%8B%EF%BC%8F%E9%99%90%E5%AE%9A%E6%A9%9F%E8%83%BD%E3%82%92%E4%BD%BF%E3%81%86).
 
-TBD
+## About
+Pixela is accepting support by [Patreon](https://www.patreon.com/).
+
+Funding from supporters is used to develop, renovate and maintain for Pixela.
+
+
+## What is Patreon?
+[Patreon](https://www.patreon.com/) is a crowdfunding platform that has been available since 2013.
+
+This is an external web service that is different from Pixela.
+
+
+## How to support Pixela by Patreon
+If you can support Pixela with Patreon, you can do the following:
+
+1. Create a [Patreon](https://www.patreon.com/) Account.
+2. Press the `Become a patron` button on [Pixela Patreon Site](https://www.patreon.com/pixe_la) to proceed.
+3. If you see the page `Thank you for your support !!`, you have registered for support.
+
+## Is there anything in return for support?
+Once Patreon has registered for Pixela support, an email will be sent automatically to the email address registered with your Patreon account.
+
+This email contains a special code called `thanks-code`.
+
+By setting this code to Pixela's `User` property, so some limited function can be used. For example, the following request:
+
+```sh
+$ curl -X PUT https://pixe.la/v1/users/a-know -H 'X-USER-TOKEN:yourtoken' -d '{"thanksCode":"ThisIsThanksCode"}'
+```
+
+## What kind of limited features are available?
+As of 2019-05-05, the features available only to users with a valid `thanks-code` are:
+
+- On the following pages, a badge will be displayed on the username.
+  - [Detail page of each graph](https://docs.pixe.la/entry/get-graph-html)
+  - [Graph list page](https://docs.pixe.la/entry/get-graph-list-html)
+- The `isSecret` property of `Graph` is available, which is a parameter to turn off the display of graph on the [graph list page](https://docs.pixe.la/entry/get-graph-list-html).
+  - In order to use this feature, you need to [update the graph definition](https://docs.pixe.la/entry/put-graph) beforehand and set `isSecret` to `true`.
+
+## Notice
+Please understand that it is only support for the development team.
+Please understand that `thanks-code` itself, and the advantage you gain from using `thanks-code` on Pixela is a bonus.
+
+Only user who can agree to these things should become patrons. Thanks.
+
+## FAQ
+- Q. What if I stop my support?
+  - A. Because Pixela is automatically linked with Patreon, limited function will not be available when you stop supporting it. The refund policy, etc. conforms to the Patreon specification.
+- Q. Is it possible to resume support again after stopping it once?
+  - A. Yes, it is possible.
+- Q. I can change the amount of support tier by Patreon's features. Are there any problems if you do?
+  - A. There is no problem, but it is not currently planned to change the benefits of Pixela.
