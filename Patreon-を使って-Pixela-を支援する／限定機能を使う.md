@@ -1,5 +1,5 @@
 ## About
-Pixela は、[Patreon](https://www.patreon.com/)による支援を受け付けています。
+Pixela は、[Patreon](https://www.patreon.com/pixe_la)による支援を受け付けています。
 
 サポーターからの支援による資金は、Pixelaの開発や改修、維持のために使われます。
 
