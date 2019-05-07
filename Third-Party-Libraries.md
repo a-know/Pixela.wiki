@@ -25,3 +25,4 @@ If you create a new library, please contact [@a_know](https://twitter.com/a_know
 - [WebService::Pixela](https://metacpan.org/release/ANATOFUZ/WebService-Pixela-0.01)
 - [noissefnoc/pixela-client-go](https://github.com/noissefnoc/pixela-client-go)
 - [noissefnoc/gas-library-pixela](https://github.com/noissefnoc/gas-library-pixela)
+- [peaceiris/actions-pixela](https://github.com/peaceiris/actions-pixela)
