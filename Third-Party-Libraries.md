@@ -26,3 +26,4 @@ If you create a new library, please contact [@a_know](https://twitter.com/a_know
 - [noissefnoc/pixela-client-go](https://github.com/noissefnoc/pixela-client-go)
 - [noissefnoc/gas-library-pixela](https://github.com/noissefnoc/gas-library-pixela)
 - [peaceiris/actions-pixela](https://github.com/peaceiris/actions-pixela)
+- [ebc-2in2crc/pixela-client-go](https://github.com/ebc-2in2crc/pixela-client-go)
