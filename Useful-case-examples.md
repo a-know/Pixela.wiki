@@ -38,6 +38,7 @@ If you publish blog etc. about your usecase, please contact [@a_know](https://tw
 - [in Japanese] [pixelaアクセスカウンターウィジェット自作してこのhugoブログに設置](https://hoshinotsuyoshi.com/post/set_my_original_pixela_counter/)
 - [in Japanese] [Pixelaを使ってはてなブログにPV数の草を生やしてみた](https://uepon.hatenadiary.com/entry/2019/04/21/150323)
 - [in Japanese] [ブンゴウメールの読書ログを自動で記録して可視化してくれる機能をリリースしました](https://bungomail.hatenablog.com/entry/2019/04/24/190742)
+- [in Japanese] [QrunchブログのサイドモジュールにPixelaグラフを表示する](https://qrunch.net/@jagijagijag1/entries/i0GxSEEcnt2ZtSb1)
 
 ## Visualization theme
 - [in Japanese] [Pixela で KUSO を生やす](https://blog.hotolab.net/entry/pixela-poo)
