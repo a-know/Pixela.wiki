@@ -31,7 +31,7 @@ $ curl -X PUT https://pixe.la/v1/users/a-know -H 'X-USER-TOKEN:yourtoken' -d '{"
 ```
 
 ## What kind of limited features are available?
-As of 2019-06-02, the features available only to users with a valid `thanks-code` are:
+As of 2019-09-21, the features available only to users with a valid `thanks-code` are:
 
 - On the following pages, a badge will be displayed on the username.
   - [Detail page of each graph](https://docs.pixe.la/entry/get-graph-html)
@@ -39,6 +39,8 @@ As of 2019-06-02, the features available only to users with a valid `thanks-code
 - The `isSecret` property of `Graph` is available, which is a parameter to turn off the display of graph on the [graph list page](https://docs.pixe.la/entry/get-graph-list-html).
   - In order to use this feature, you need to [update the graph definition](https://docs.pixe.la/entry/put-graph) beforehand and set `isSecret` to `true`.
 - The `Graph` property `publishOptionalData` to include the `optionalData` of each Pixel in the generated SVG data is enabled.
+- You can specify `multipleOf` in the `condition` property of `Notification`.
+- Multiple notifications can be defined for a graph.
 
 ## Notice
 Please understand that it is only support for the development team.
