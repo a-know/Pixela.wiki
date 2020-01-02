@@ -6,7 +6,6 @@ If you publish blog etc. about your usecase, please contact [@a_know](https://tw
 - [in Japanese] [Pixela で飲酒杯数を草を生やして記録する (Android のウィジェットボタンをタップして) - あじーん-0.0.2-SNAPSHOT](http://nishikawasasaki.hatenablog.com/entry/2018/10/15/172832)
 - [in Japanese] [Pixela をSlackにつないで遊んでみた - 大好き！にちようび](http://daisuki.nichiyoubi.land/entry/2018/10/16/134123) ([Presentation](https://speakerdeck.com/o0h/about-pixela-bot))
 - [in Japanese] [Serverless + PixelaでMackerelのアラートで草生やしてみた](https://blog.tukae.lu/entry/2018/10/21/sls-mackerel-alert-with-pixela)
-- [in Japanese] [『IFTTT』から『Pixela』を利用する](https://takapiko.hatenablog.com/entry/2018/10/21/140504)
 - [in Japanese] [Pixela の更新で IFTTT 連携できるようになったので Google Home から飲酒記録できるようにした](http://nishikawasasaki.hatenablog.com/entry/2018/10/21/223016)
 - [in Japanese] [PixelaでTweet数を計測する](https://chiastolite.hatenablog.com/entry/2018/10/21/224125)
 - [in Japanese] [SORACOM LTE-M Buttonで飲酒をPixelaに記録する](https://blog.sushi.money/entry/2018/11/02/200828)
