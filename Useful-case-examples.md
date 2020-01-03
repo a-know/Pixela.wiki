@@ -62,3 +62,4 @@ If you publish blog etc. about your usecase, please contact [@a_know](https://tw
 - [in Japanese] [pixela-java-client の version 0.2 を maven repository にリリースしました](https://mike-neck.hatenadiary.com/entry/2019/02/18/080000)
 - [in Japanese] [Pixelaで乃木坂46のモバメを可視化する](https://kikutaro777.hatenablog.com/entry/2019/03/31/211649)
 - [in Japanese] [Pixelaを使ってリリース回数をカウント！ リリースの草を生やして早４ヶ月 。](https://yourmystar-engineer.hatenablog.jp/entry/2019/07/18/204214)
+- [in Japanese] [冬休みの自由研究 (3) 〜 俺は一日どのくらい走って (歩いて) いるのかを Fitbit Web API と pixela を使って可視化する検証 CircleCI 添えて 〜](https://inokara.hateblo.jp/entry/2020/01/03/132348)
