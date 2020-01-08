@@ -25,6 +25,7 @@ If you publish blog etc. about your usecase, please contact [@a_know](https://tw
 - [in Japanese] [pixelaを使ってScrapboxに草を生やした](https://scrapbox.io/sudow/pixela%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6Scrapbox%E3%81%AB%E8%8D%89%E3%82%92%E7%94%9F%E3%82%84%E3%81%97%E3%81%9F)
 - [in Japanese] [AWS Lambda を使って Github リポジトリのクローン数の草を Pixela に生やすメモ。](http://ebc-2in2crc.hatenablog.jp/entry/2019/08/13/173707)
 - [in Japanese] [[Pixela][FaaStRuby] iPhoneの「ショートカット」で XX した数を記録する](https://sogaoh.qrunch.io/entries/hJSEdakeIoW7N0ZF)
+- [in Japanese] [草APIサービス Pixela を使って目薬の回数をiPhoneで記録出来るようにした](https://www.ikkitang1211.site/entry/2020/01/07/000403)
 
 ## Viewing method, Appearance
 - [in Japanese] [【look-pixela】草をはやせるAPIのPixelaをシェア出来るサービスを作った](https://blog.zoe.tools/entry/2018/11/15/205811)
