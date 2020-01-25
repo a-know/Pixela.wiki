@@ -1,6 +1,10 @@
 This page introduces the libraries that the user made to make use of Pixela API conveniently.
 If you create a new library, please contact [@a_know](https://twitter.com/a_know) or notify @a-know with this repository's issue. I will give you Official Goods　([About (in Japanese)](https://blog.a-know.me/entry/2019/01/20/103046))!
 
+## iOS/iPad App
+- [PixelaUI](https://apps.apple.com/jp/app/pixelaui/id1495611090?ign-mpt=uo%3D4)
+    - [in Japanese][iOS/iPadOSアプリ PixelaUI 0.1.0 をリリースしました #pixela](https://yutailang0119.hatenablog.com/entry/pixelaui-0_1_0)
+
 ## Libraries
 - [mattn/vim-pixela](https://github.com/mattn/vim-pixela)
 - [sue445/pixela](https://github.com/sue445/pixela)
