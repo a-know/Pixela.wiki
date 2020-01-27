@@ -27,6 +27,7 @@ If you publish blog etc. about your usecase, please contact [@a_know](https://tw
 - [in Japanese] [[Pixela][FaaStRuby] iPhoneの「ショートカット」で XX した数を記録する](https://sogaoh.qrunch.io/entries/hJSEdakeIoW7N0ZF)
 - [in Japanese] [草APIサービス Pixela を使って目薬の回数をiPhoneで記録出来るようにした](https://www.ikkitang1211.site/entry/2020/01/07/000403)
 - [in Japanese] [iOSショートカットでヘルスケアとPixelaに水分摂取量を記録する](https://diary.shu-cream.net/2020/01/18/01.html)
+- [in Japanese] [リングフィットアドベンチャーの運動ログをサーバーレスでPixelaに記録する](https://jagijagijag1.qrunch.io/entries/4sikGaH0wmD8vabA)
 
 ## Viewing method, Appearance
 - [in Japanese] [【look-pixela】草をはやせるAPIのPixelaをシェア出来るサービスを作った](https://blog.zoe.tools/entry/2018/11/15/205811)
