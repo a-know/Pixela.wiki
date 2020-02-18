@@ -27,7 +27,7 @@ If you publish blog etc. about your usecase, please contact [@a_know](https://tw
 - [in Japanese] [[Pixela][FaaStRuby] iPhoneの「ショートカット」で XX した数を記録する](https://sogaoh.qrunch.io/entries/hJSEdakeIoW7N0ZF)
 - [in Japanese] [草APIサービス Pixela を使って目薬の回数をiPhoneで記録出来るようにした](https://www.ikkitang1211.site/entry/2020/01/07/000403)
 - [in Japanese] [iOSショートカットでヘルスケアとPixelaに水分摂取量を記録する](https://diary.shu-cream.net/2020/01/18/01.html)
-- [in Japanese] [リングフィットアドベンチャーの運動ログをサーバーレスでPixelaに記録する](https://jagijagijag1.qrunch.io/entries/4sikGaH0wmD8vabA)
+- [in Japanese] [リングフィットアドベンチャーの運動ログをサーバーレスでPixelaに記録する](https://jagijagijag1.qrunch.io/entries/4sikGaH0wmD8vabA))
 
 ## Viewing method, Appearance
 - [in Japanese] [【look-pixela】草をはやせるAPIのPixelaをシェア出来るサービスを作った](https://blog.zoe.tools/entry/2018/11/15/205811)
@@ -68,3 +68,4 @@ If you publish blog etc. about your usecase, please contact [@a_know](https://tw
 - [in Japanese] [Pixelaを使ってリリース回数をカウント！ リリースの草を生やして早４ヶ月 。](https://yourmystar-engineer.hatenablog.jp/entry/2019/07/18/204214)
 - [in Japanese] [冬休みの自由研究 (3) 〜 俺は一日どのくらい走って (歩いて) いるのかを Fitbit Web API と pixela を使って可視化する検証 CircleCI 添えて 〜](https://inokara.hateblo.jp/entry/2020/01/03/132348)
 - [in Japanese] [pixela APIを使ってアクセス数を可視化する](https://ckoshien.hatenablog.jp/entry/2020/02/02/003558)
+- [in Japanese] [pixelaでPCの利用状況を可視化する](https://qiita.com/winuim/items/968980e898e2322473ad
