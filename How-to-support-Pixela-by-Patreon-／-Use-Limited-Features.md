@@ -55,3 +55,5 @@ Only user who can agree to these things should become patrons. Thanks.
   - A. Yes, it is possible.
 - Q. I can change the amount of support tier by Patreon's features. Are there any problems if you do?
   - A. There is no problem, but it is not currently planned to change the benefits of Pixela.
+- Q. I have multiple Pixela user accounts. Can I share `thanks-code` between those user accounts?
+  - A. There is no problem.
