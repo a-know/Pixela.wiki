@@ -70,3 +70,4 @@ If you publish blog etc. about your usecase, please contact [@a_know](https://tw
 - [in Japanese] [冬休みの自由研究 (3) 〜 俺は一日どのくらい走って (歩いて) いるのかを Fitbit Web API と pixela を使って可視化する検証 CircleCI 添えて 〜](https://inokara.hateblo.jp/entry/2020/01/03/132348)
 - [in Japanese] [pixela APIを使ってアクセス数を可視化する](https://ckoshien.hatenablog.jp/entry/2020/02/02/003558)
 - [in Japanese] [pixelaでPCの利用状況を可視化する](https://qiita.com/winuim/items/968980e898e2322473ad)
+- [in Japanese] [JustFocus×watchcat ~ pomodoroの回数を自動でpixelaに記録する ~](https://blog.konboi.com/post/2020/03/11/120926/)
