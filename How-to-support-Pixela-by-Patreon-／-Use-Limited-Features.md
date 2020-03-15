@@ -31,9 +31,9 @@ $ curl -X PUT https://pixe.la/v1/users/a-know -H 'X-USER-TOKEN:yourtoken' -d '{"
 ```
 
 ## What kind of limited features are available?
-As of 2019-09-21, the features available only to users with a valid `thanks-code` are:
+As of 2020-03-15, the features available only to users with a valid `thanks-code` are:
 
-- On the following pages, a badge will be displayed on the username.
+- On the following pages, a badge will be displayed on the username. In addition, paging of each graph will be possible.
   - [Detail page of each graph](https://docs.pixe.la/entry/get-graph-html)
   - [Graph list page](https://docs.pixe.la/entry/get-graph-list-html)
 - The `isSecret` property of `Graph` is available, which is a parameter to turn off the display of graph on the [graph list page](https://docs.pixe.la/entry/get-graph-list-html).
