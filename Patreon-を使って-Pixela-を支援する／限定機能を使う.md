@@ -29,9 +29,9 @@ $ curl -X PUT https://pixe.la/v1/users/a-know -H 'X-USER-TOKEN:yourtoken' -d '{"
 ```
 
 ## 利用可能になる限定機能はどのようなものですか？
-2019-09-21 時点で、有効な `thanks-code` が設定されているユーザーだけが利用可能な機能は、以下の通りです。
+2020-03-15 時点で、有効な `thanks-code` が設定されているユーザーだけが利用可能な機能は、以下の通りです。
 
-- 以下のページにおいて、ユーザー名にバッジが表示されます。
+- 以下のページにおいて、ユーザー名にバッジが表示されます。また、各グラフのページングが可能になります。
   - [各グラフの詳細ページ](https://docs.pixe.la/entry/get-graph-html)
   - [グラフ一覧ページ](https://docs.pixe.la/entry/get-graph-list-html)
 - [グラフ一覧ページ](https://docs.pixe.la/entry/get-graph-list-html)に任意のグラフを表示させなくするためのパラメータである、`Graph` の `isSecret` が有効になります。
