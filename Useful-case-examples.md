@@ -2,6 +2,9 @@ This page introduces convenient and interesting case examples using Pixela.
 
 If you publish blog etc. about your usecase, please contact [@a_know](https://twitter.com/a_know) or notify @a-know with this repository's issue. I will give you Official Goods　([About (in Japanese)](https://blog.a-know.me/entry/2019/01/20/103046))!
 
+## How to use
+- [in Japanese] [Scrapboxとpixelaを使って草を生やすメモ](https://readmaster.net/think-issue-memo/prog/scrapbox%E3%81%A8pixela%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E8%8D%89%E3%82%92%E7%94%9F%E3%82%84%E3%81%99%E3%83%A1%E3%83%A2/)
+
 ## Posting method
 - [in Japanese] [Pixela で飲酒杯数を草を生やして記録する (Android のウィジェットボタンをタップして) - あじーん-0.0.2-SNAPSHOT](http://nishikawasasaki.hatenablog.com/entry/2018/10/15/172832)
 - [in Japanese] [Pixela をSlackにつないで遊んでみた - 大好き！にちようび](http://daisuki.nichiyoubi.land/entry/2018/10/16/134123) ([Presentation](https://speakerdeck.com/o0h/about-pixela-bot))
@@ -48,6 +51,7 @@ If you publish blog etc. about your usecase, please contact [@a_know](https://tw
 - [in Japanese] [ポモドーロタイマーの進捗をPixelaで管理する](https://blog.hello-world.jp.net/chrome/5250/)
 - [in Japanese] [Scrapbox への更新がどれくらい活発におこなわれているかを Pixela で可視化する](https://blog.a-know.me/entry/2019/10/22/182629)
 - [in Japanese] [Pixelaという草APIサービスを利用して、WordPressのPV数をGitHub風に草生やしてサイドバーに表示させたい(丁寧に)](https://wp.suwa3.me/2019/12/28/pixela%e3%81%a8%e3%81%84%e3%81%86%e8%8d%89api%e3%82%b5%e3%83%bc%e3%83%93%e3%82%b9%e3%82%92%e5%88%a9%e7%94%a8%e3%81%97%e3%81%a6%e3%80%81wordpress%e3%81%aepv%e6%95%b0%e3%82%92github%e9%a2%a8%e3%81%ab-2/)
+- [in Japanese] [M5Stackの中にpixelaの草を出現させる](https://qiita.com/kenchankunsan/items/b91ead5b4d29ff36ef47)
 
 ## Visualization theme
 - [in Japanese] [Pixela で KUSO を生やす](https://blog.hotolab.net/entry/pixela-poo)
