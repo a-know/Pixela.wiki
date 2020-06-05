@@ -27,7 +27,7 @@ If you publish blog etc. about your usecase, please contact [@a_know](https://tw
 - [in Japanese] ["草APIサービス" Pixela の Google Apps Script ライブラリを作成しました](http://noissefnoc.hateblo.jp/entry/2019/04/08/190000)
 - [in Japanese] [GitHubに草を生やすようにアウトプットを可視化するツールを作成している話](http://midori5.hatenablog.com/entry/2019/04/26/200719)
 - [in Japanese] [pixelaを使ってScrapboxに草を生やした](https://scrapbox.io/sudow/pixela%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6Scrapbox%E3%81%AB%E8%8D%89%E3%82%92%E7%94%9F%E3%82%84%E3%81%97%E3%81%9F)
-- [in Japanese] [AWS Lambda を使って Github リポジトリのクローン数の草を Pixela に生やすメモ。](http://ebc-2in2crc.hatenablog.jp/entry/2019/08/13/173707)
+- [in Japanese] [AWS Lambda と pixela4go を使って Github リポジトリのクローン数の草を Pixela に生やすメモ。](https://ebc-2in2crc.hatenablog.jp/entry/2020/06/05/222340)
 - [in Japanese] [[Pixela][FaaStRuby] iPhoneの「ショートカット」で XX した数を記録する](https://sogaoh.qrunch.io/entries/hJSEdakeIoW7N0ZF)
 - [in Japanese] [草APIサービス Pixela を使って目薬の回数をiPhoneで記録出来るようにした](https://www.ikkitang1211.site/entry/2020/01/07/000403)
 - [in Japanese] [iOSショートカットでヘルスケアとPixelaに水分摂取量を記録する](https://diary.shu-cream.net/2020/01/18/01.html)
