@@ -35,6 +35,7 @@ If you publish blog etc. about your usecase, please contact [@a_know](https://tw
 - [in Japanese] [pixelaとiPhoneで毎日の体温を記録する](https://qiita.com/winuim/items/8ae667f16d126ff315e5)
 - [in Japanese] [PixelaのWebhookを叩くGitHub Actionsを作ってみた](http://ryosms.livedoor.blog/archives/9476742.html)
 - [in Japanese] [Kotlin と Android アプリ開発の入門がてら Firebase と連携して Pixela に運動記録をつけるアプリを作ってみた](https://sachaos.github.io/engineering/android/kotlin/firebase/2020/05/16/android-firebase-pixela.html)
+- [in Japanese] [Pixela の CLI ツール pa を作りました。](https://ebc-2in2crc.hatenablog.jp/entry/2020/07/12/184711)
 
 ## Viewing method, Appearance
 - [in Japanese] [【look-pixela】草をはやせるAPIのPixelaをシェア出来るサービスを作った](https://blog.zoe.tools/entry/2018/11/15/205811)
