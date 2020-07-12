@@ -5,6 +5,10 @@ If you create a new library, please contact [@a_know](https://twitter.com/a_know
 - [PixelaUI](https://apps.apple.com/jp/app/pixelaui/id1495611090?ign-mpt=uo%3D4)
     - detail; [iOS/iPadOSアプリ PixelaUI 0.1.0 をリリースしました #pixela](https://yutailang0119.hatenablog.com/entry/pixelaui-0_1_0)(in Japanese)
 
+## CLI Tool
+- [a-know/pi](https://github.com/a-know/pi)
+- [ebc-2in2crc/pa](https://github.com/ebc-2in2crc/pa)
+
 ## Libraries
 - [mattn/vim-pixela](https://github.com/mattn/vim-pixela)
 - [sue445/pixela](https://github.com/sue445/pixela)
