@@ -81,3 +81,4 @@ If you publish blog etc. about your usecase, please contact [@a_know](https://tw
 - [in Japanese] [pixela APIを使ってアクセス数を可視化する](https://ckoshien.hatenablog.jp/entry/2020/02/02/003558)
 - [in Japanese] [pixelaでPCの利用状況を可視化する](https://qiita.com/winuim/items/968980e898e2322473ad)
 - [in Japanese] [JustFocus×watchcat ~ pomodoroの回数を自動でpixelaに記録する ~](https://blog.konboi.com/post/2020/03/11/120926/)
+- [in Japanese] [Pixelaを使ってデプロイを可視化してみた #pixela](https://tech.holmescloud.com/entry/2020/07/27/203116)
