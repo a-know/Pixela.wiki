@@ -38,6 +38,7 @@ If you publish blog etc. about your usecase, please contact [@a_know](https://tw
 - [in Japanese] [Pixela の CLI ツール pa を作りました。](https://ebc-2in2crc.hatenablog.jp/entry/2020/07/12/184711)
 - [in Japanese] [Pixela への活動記録をスマホとNFCタグで自動化する（iOS / Android）](https://blog.a-know.me/entry/2020/07/19/221201)
 - [in Japanese] [TwitterとPixelaをIFTTTでつないで自分の学びを可視化する](https://note.com/at946/n/n835f757c7e3c)
+- [in Japanese] [pixe.laで読書ログを作ってみた](https://blog.usagiga.me/posts/2020-08-27-pixela-reading-log/)
 
 ## Viewing method, Appearance
 - [in Japanese] [【look-pixela】草をはやせるAPIのPixelaをシェア出来るサービスを作った](https://blog.zoe.tools/entry/2018/11/15/205811)
