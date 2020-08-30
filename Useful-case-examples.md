@@ -1,6 +1,6 @@
 This page introduces convenient and interesting case examples using Pixela.
 
-If you publish blog etc. about your usecase, please contact [@a_know](https://twitter.com/a_know) or notify @a-know with this repository's issue. I will give you Official Goods　([About (in Japanese)](https://blog.a-know.me/entry/2019/01/20/103046))!
+If you publish blog etc. about your use-case, please contact [@a_know](https://twitter.com/a_know) or notify @a-know with this repository's issue. I will give you Official Goods　([About (in Japanese)](https://blog.a-know.me/entry/2019/01/20/103046))!
 
 ## How to use
 - [in Japanese] [Scrapboxとpixelaを使って草を生やすメモ](https://readmaster.net/think-issue-memo/prog/scrapbox%E3%81%A8pixela%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E8%8D%89%E3%82%92%E7%94%9F%E3%82%84%E3%81%99%E3%83%A1%E3%83%A2/)
@@ -39,6 +39,7 @@ If you publish blog etc. about your usecase, please contact [@a_know](https://tw
 - [in Japanese] [Pixela への活動記録をスマホとNFCタグで自動化する（iOS / Android）](https://blog.a-know.me/entry/2020/07/19/221201)
 - [in Japanese] [TwitterとPixelaをIFTTTでつないで自分の学びを可視化する](https://note.com/at946/n/n835f757c7e3c)
 - [in Japanese] [pixe.laで読書ログを作ってみた](https://blog.usagiga.me/posts/2020-08-27-pixela-reading-log/)
+- [in Japanese] [Pixelaで体重を記録してみてる話](http://ryosms.livedoor.blog/archives/9561376.html)
 
 ## Viewing method, Appearance
 - [in Japanese] [【look-pixela】草をはやせるAPIのPixelaをシェア出来るサービスを作った](https://blog.zoe.tools/entry/2018/11/15/205811)
