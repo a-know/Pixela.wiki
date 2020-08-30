@@ -12,6 +12,13 @@ If you create a new library, please contact [@a_know](https://twitter.com/a_know
 - [a-know/pi](https://github.com/a-know/pi)
 - [ebc-2in2crc/pa](https://github.com/ebc-2in2crc/pa)
 
+## Other app
+- [jagijagijag1/pixela-dashboard](https://github.com/jagijagijag1/pixela-dashboard)
+- [ryosms/pixela-marquee](https://github.com/ryosms/pixela-marquee)
+- [makowis/pixela-gui](https://github.com/makowis/pixela-gui)
+- [ryosms/pixela2img](https://github.com/ryosms/pixela2img)
+- [ryosms/pixela-health](https://github.com/ryosms/pixela-health)
+
 ## Libraries
 - [mattn/vim-pixela](https://github.com/mattn/vim-pixela)
 - [sue445/pixela](https://github.com/sue445/pixela)
@@ -21,14 +28,10 @@ If you create a new library, please contact [@a_know](https://twitter.com/a_know
 - [mottox2/pixela-node](https://github.com/mottox2/pixela-node)
 - [yamash723/pixelast](https://github.com/yamash723/pixelast)
 - [otoyo/pixela_ex](https://github.com/otoyo/pixela_ex)
-- [jagijagijag1/pixela-dashboard](https://github.com/jagijagijag1/pixela-dashboard)
 - [heavenshell/py-pixela](https://github.com/heavenshell/py-pixela)
 - [ariarijp/phpixela](https://github.com/ariarijp/phpixela)
 - [s-ichikawa/piql](https://github.com/s-ichikawa/piql)
 - [kakkun61/pixela-client-haskell](https://github.com/kakkun61/pixela-client-haskell)
-- [ryosms/pixela-marquee](https://github.com/ryosms/pixela-marquee)
-- [makowis/pixela-gui](https://github.com/makowis/pixela-gui)
-- [ryosms/pixela2img](https://github.com/ryosms/pixela2img)
 - [mika-f/Pixela](https://github.com/mika-f/Pixela)
 - [mike-neck/pixela-java-client](https://github.com/mike-neck/pixela-java-client)
 - [wktk/pixela-electricity](https://github.com/wktk/pixela-electricity)
