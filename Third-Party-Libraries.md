@@ -12,6 +12,10 @@ If you create a new library, please contact [@a_know](https://twitter.com/a_know
 - [a-know/pi](https://github.com/a-know/pi)
 - [ebc-2in2crc/pa](https://github.com/ebc-2in2crc/pa)
 
+## GitHub Actions
+- [peaceiris/actions-pixela](https://github.com/peaceiris/actions-pixela)
+- [mike-neck/action-pixela-increment](https://github.com/mike-neck/action-pixela-increment)
+
 ## Other app
 - [jagijagijag1/pixela-dashboard](https://github.com/jagijagijag1/pixela-dashboard)
 - [ryosms/pixela-marquee](https://github.com/ryosms/pixela-marquee)
@@ -39,6 +43,5 @@ If you create a new library, please contact [@a_know](https://twitter.com/a_know
 - [WebService::Pixela](https://metacpan.org/release/ANATOFUZ/WebService-Pixela-0.01)
 - [noissefnoc/pixela-client-go](https://github.com/noissefnoc/pixela-client-go)
 - [noissefnoc/gas-library-pixela](https://github.com/noissefnoc/gas-library-pixela)
-- [peaceiris/actions-pixela](https://github.com/peaceiris/actions-pixela)
 - [Econa77/Pixela.swift](https://github.com/Econa77/Pixela.swift)
 - [ebc-2in2crc/pixela4go](https://github.com/ebc-2in2crc/pixela4go)
