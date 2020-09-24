@@ -40,6 +40,7 @@ If you publish blog etc. about your use-case, please contact [@a_know](https://t
 - [in Japanese] [TwitterとPixelaをIFTTTでつないで自分の学びを可視化する](https://note.com/at946/n/n835f757c7e3c)
 - [in Japanese] [pixe.laで読書ログを作ってみた](https://blog.usagiga.me/posts/2020-08-27-pixela-reading-log/)
 - [in Japanese] [Pixelaで体重を記録してみてる話](http://ryosms.livedoor.blog/archives/9561376.html)
+- [in Japanese] [Pixelaに飲酒記録するiOSショートカットに、24時を過ぎた飲酒も「今日」とする日付またぎ対応を入れた](https://blog.watahari.com/2020/09/pixelaios24.html)
 
 ## Viewing method, Appearance
 - [in Japanese] [【look-pixela】草をはやせるAPIのPixelaをシェア出来るサービスを作った](https://blog.zoe.tools/entry/2018/11/15/205811)
