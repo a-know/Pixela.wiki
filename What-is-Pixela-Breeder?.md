@@ -1,4 +1,4 @@
-Japanese versions is here.
+Japanese versions is [here](https://github.com/a-know/Pixela/wiki/%E3%80%8CPixela-%E3%83%96%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC%E3%80%8D%E3%81%A8%E3%81%AF%EF%BC%9F).
 
 Pixela is a Web API only service. So I understand that it can be difficult to use in some situations and difficult to approach for some people.
 
