@@ -43,6 +43,7 @@ If you publish blog etc. about your use-case, please contact [@a_know](https://t
 - [in Japanese] [Pixelaに飲酒記録するiOSショートカットに、24時を過ぎた飲酒も「今日」とする日付またぎ対応を入れた](https://blog.watahari.com/2020/09/pixelaios24.html)
 - [in Japanese] [CI で Gitリポジトリ への push を Pixela に記録する](https://zenn.dev/sogaoh/articles/20-10-17-f3750a76ca19603736cd)
 - [in Japanese] [Pixela への API リクエストのためのコマンドと itchyny/fillin との組み合わせが便利](https://blog.a-know.me/entry/2020/10/18/230045)
+- [IFTTT: Track Everything with Pixela and Alexa](https://dev.to/arisa_dev/ifttt-track-everything-with-pixela-and-alexa-56dj)
 
 ## Management
 - [in Japanese] [TerraformでPixelaのグラフを宣言できるProviderを作った](https://budougumi0617.github.io/2020/12/11/terraform_provider_pixela/)
