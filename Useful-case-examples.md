@@ -69,6 +69,7 @@ If you publish blog etc. about your use-case, please contact [@a_know](https://t
 - [in Japanese] [M5Stackの中にpixelaの草を出現させる](https://qiita.com/kenchankunsan/items/b91ead5b4d29ff36ef47)
 - [in Japanese] [Trello の活発さを Pixela で可視化する](https://blog.a-know.me/entry/2020/08/06/134144)
 - [in Japanese] [Scrapboxに草を生やす](https://chiroru-memo.hatenablog.com/entry/2020/12/29/235910)
+- [in Japanese] [【Todoist→Pixela】Todoistでタスクを完了したら草生やす](https://ikmbear.hatenablog.com/entry/2021/01/08/122806)
 
 ## Visualization theme
 - [in Japanese] [Pixela で KUSO を生やす](https://blog.hotolab.net/entry/pixela-poo)
