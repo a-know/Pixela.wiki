@@ -15,6 +15,8 @@ If you create a new library, please contact [@a_know](https://twitter.com/a_know
 ## GitHub Actions
 - [peaceiris/actions-pixela](https://github.com/peaceiris/actions-pixela)
 - [mike-neck/action-pixela-increment](https://github.com/mike-neck/action-pixela-increment)
+- [actions-museum/action-pixela](https://github.com/actions-museum/action-pixela)
+    - [https://github.com/marketplace/actions/action-pixela](https://github.com/marketplace/actions/action-pixela)
 
 ## Other app
 - [jagijagijag1/pixela-dashboard](https://github.com/jagijagijag1/pixela-dashboard)
