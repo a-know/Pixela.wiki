@@ -5,6 +5,7 @@ If you publish blog etc. about your use-case, please contact [@a_know](https://t
 ## How to use
 - [in Japanese] [Scrapboxとpixelaを使って草を生やすメモ](https://readmaster.net/think-issue-memo/prog/scrapbox%E3%81%A8pixela%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E8%8D%89%E3%82%92%E7%94%9F%E3%82%84%E3%81%99%E3%83%A1%E3%83%A2/)
 - [in Japanese] [スマホで気軽に「草」を生やそう「Pixela」「Pixela UI」を使ってみた](https://yoshitaku-jp.hatenablog.com/entry/2020/06/01/103000)
+- [How Pixela Manages](https://www.notion.so/How-Pixela-Manages-8a72e958c0b6411485bd064a953b1e01)
 
 ## Posting method
 - [in Japanese] [Pixela で飲酒杯数を草を生やして記録する (Android のウィジェットボタンをタップして) - あじーん-0.0.2-SNAPSHOT](http://nishikawasasaki.hatenablog.com/entry/2018/10/15/172832)
