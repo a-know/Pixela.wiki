@@ -98,3 +98,4 @@ If you publish blog etc. about your use-case, please contact [@a_know](https://t
 - [in Japanese] [JustFocus×watchcat ~ pomodoroの回数を自動でpixelaに記録する ~](https://blog.konboi.com/post/2020/03/11/120926/)
 - [in Japanese] [Pixelaを使ってデプロイを可視化してみた #pixela](https://tech.holmescloud.com/entry/2020/07/27/203116)
 - [in Japanese] [iPhoneヘルスケアの歩数データをPixelaに入れ込む](https://swfz.hatenablog.com/entry/2020/11/26/200401)
+- [in Japanese] [ワークアウトしたら Pixela に草を生やす PWA](https://blog.kondoumh.com/entry/2021/01/11/180902)
