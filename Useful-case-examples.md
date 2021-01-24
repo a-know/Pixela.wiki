@@ -71,6 +71,7 @@ If you publish blog etc. about your use-case, please contact [@a_know](https://t
 - [in Japanese] [Trello の活発さを Pixela で可視化する](https://blog.a-know.me/entry/2020/08/06/134144)
 - [in Japanese] [Scrapboxに草を生やす](https://chiroru-memo.hatenablog.com/entry/2020/12/29/235910)
 - [in Japanese] [【Todoist→Pixela】Todoistでタスクを完了したら草生やす](https://ikmbear.hatenablog.com/entry/2021/01/08/122806)
+- [in Japanese][Trelloのタスク完了でGitHubのような芝を生やして達成感を生み出してみた](https://qiita.com/wamisnet/items/8cd6d4a569ef6c03efb7)
 
 ## Visualization theme
 - [in Japanese] [Pixela で KUSO を生やす](https://blog.hotolab.net/entry/pixela-poo)
