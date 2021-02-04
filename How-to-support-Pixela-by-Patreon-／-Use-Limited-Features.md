@@ -20,7 +20,7 @@ If you can support Pixela with Patreon, you can do the following:
 3. If you see the page `Thank you for your support !!`, you have registered for support.
 
 ## Is there anything in return for support?
-Once Patreon has registered for Pixela support, an email will be sent automatically to the email address registered with your Patreon account.
+Once Patreon has registered for Pixela support, an email will be sent automatically to the email address registered with your Patreon account.(No matter which support plan you choose, an email will be sent.)
 
 This email contains a special code called `thanks-code`.
 
@@ -64,3 +64,5 @@ Only user who can agree to these things should become patrons. Thanks.
   - A. There is no problem, but it is not currently planned to change the benefits of Pixela.
 - Q. I have multiple Pixela user accounts. Can I share `thanks-code` between those user accounts?
   - A. There is no problem.
+- Q. I am belong to a organization (or company). Can we share `thanks-code` within my organization (or my company) ?
+  - A. If you register support as a Logo/Icon Supporter, you can share it.
