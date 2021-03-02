@@ -17,6 +17,7 @@ If you create a new library, please contact [@a_know](https://twitter.com/a_know
 - [mike-neck/action-pixela-increment](https://github.com/mike-neck/action-pixela-increment)
 - [actions-museum/action-pixela](https://github.com/actions-museum/action-pixela)
     - [https://github.com/marketplace/actions/action-pixela](https://github.com/marketplace/actions/action-pixela)
+- [ryosms/pixela-webhook-action](https://github.com/marketplace/actions/pixela-webhook-action)
 
 ## Other app
 - [jagijagijag1/pixela-dashboard](https://github.com/jagijagijag1/pixela-dashboard)
