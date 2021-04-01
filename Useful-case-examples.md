@@ -48,6 +48,7 @@ If you publish blog etc. about your use-case, please contact [@a_know](https://t
 - [IFTTT: Track Everything with Pixela and Alexa](https://dev.to/arisa_dev/ifttt-track-everything-with-pixela-and-alexa-56dj)
 - [in Japanese] [Togglの作業時間をPixelaで可視化する](https://takagi.blog/visualizing-toggl-work-time-with-pixela/)
 - [in Japanese] [GASで作った「Togglの作業時間をPixelaで可視化する」やつをRuby + GitHub Actionsにリプレイスした](https://takagi.blog/ruby-and-github-actions-version-of-visualizing-toggl-work-time-with-pixela/)
+- [in Japanese][歩いて草を生やす。健康へのモチベーションを維持する連携フローを作った - Google Fit・Google Apps Script・Google Sheets・Pixela](歩いて草を生やす。健康へのモチベーションを維持する連携フローを作った - Google Fit・Google Apps Script・Google Sheets・Pixela)
 
 ## Management
 - [in Japanese] [TerraformでPixelaのグラフを宣言できるProviderを作った](https://budougumi0617.github.io/2020/12/11/terraform_provider_pixela/)
@@ -74,6 +75,7 @@ If you publish blog etc. about your use-case, please contact [@a_know](https://t
 - [in Japanese] [【Todoist→Pixela】Todoistでタスクを完了したら草生やす](https://ikmbear.hatenablog.com/entry/2021/01/08/122806)
 - [in Japanese] [Trelloのタスク完了でGitHubのような芝を生やして達成感を生み出してみた](https://qiita.com/wamisnet/items/8cd6d4a569ef6c03efb7)
 - [in Japanese] [Roomba で掃除が完了したら IFTTT 経由で Pixe.la で草を生やす](https://blog.chaspy.me/entry/2021/03/22/120000)
+- [in Japanese] [Pixelaに体重を記録して丸9ヶ月経ったので可視化してみる](https://ryosms.livedoor.blog/archives/9674237.html)
 
 ## Visualization theme
 - [in Japanese] [Pixela で KUSO を生やす](https://blog.hotolab.net/entry/pixela-poo)
