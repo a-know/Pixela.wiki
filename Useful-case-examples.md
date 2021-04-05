@@ -54,6 +54,9 @@ If you publish blog etc. about your use-case, please contact [@a_know](https://t
 ## Management
 - [in Japanese] [TerraformでPixelaのグラフを宣言できるProviderを作った](https://budougumi0617.github.io/2020/12/11/terraform_provider_pixela/)
 
+## As a day-series database
+- [in Japanese] [PixelaをActiveRecordのように使う試み](https://takagi.blog/using-pixela-like-activerecord/)
+
 ## Viewing method, Appearance
 - [in Japanese] [【look-pixela】草をはやせるAPIのPixelaをシェア出来るサービスを作った](https://blog.zoe.tools/entry/2018/11/15/205811)
 - [in Japanese] [はてなブログに Pixela グラフを埋め込んで、さらにツールチップを表示させる方法](https://blog.a-know.me/entry/2018/11/20/220257)
