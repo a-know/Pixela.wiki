@@ -29,21 +29,23 @@ $ curl -X PUT https://pixe.la/v1/users/a-know -H 'X-USER-TOKEN:yourtoken' -d '{"
 ```
 
 ## 利用可能になる限定機能はどのようなものですか？
-2020-10-16 時点で、有効な `thanks-code` が設定されているユーザーだけが利用可能な機能は、以下の通りです。
+2021-05-16 時点で、有効な `thanks-code` が設定されているユーザーだけが利用可能な機能は、以下の通りです。
 
 - 以下のページにおいて、Pixela Supporter であることを示すバッジが表示されます。
   - [各グラフの詳細ページ](https://docs.pixe.la/entry/get-graph-html)
-  - [グラフ一覧ページ](https://docs.pixe.la/entry/get-graph-list-html)
   - [ユーザープロフィールページ](https://docs.pixe.la/entry/get-profile)
 - [ユーザープロフィールページ](https://docs.pixe.la/entry/get-profile) において、以下の情報が表示されるようになります。
   - `title`
   - `aboutURL`
   - プロフィールページのPV数の推移グラフ
   - 投稿Pixel数の推移グラフ
+- [Retina](https://docs.pixe.la/entry/get-a-retina) が表示可能になります。
+  - Retinaは以下のページ内ツールチップでも表示されます。
+      - [ユーザープロフィールページ](https://docs.pixe.la/entry/get-profile)
+      - [各グラフの詳細ページ](https://docs.pixe.la/entry/get-graph-html)
 - 以下のページにおいて、グラフのページングが可能になります。
   - [各グラフの詳細ページ](https://docs.pixe.la/entry/get-graph-html)
-  - [グラフ一覧ページ](https://docs.pixe.la/entry/get-graph-list-html)
-- [グラフ一覧ページ](https://docs.pixe.la/entry/get-graph-list-html)や[ユーザープロフィールページ](https://docs.pixe.la/entry/get-profile)に任意のグラフを表示させなくするためのパラメータである、`Graph` の `isSecret` が有効になります。
+- [ユーザープロフィールページ](https://docs.pixe.la/entry/get-profile)に任意のグラフを表示させなくするためのパラメータである、`Graph` の `isSecret` が有効になります。
   - この機能を利用するためには、あらかじめ[グラフ定義を更新](https://docs.pixe.la/entry/put-graph)し、`isSecret` に `true` を設定しておく必要があります。
 - 各 Pixel の `optionalData` を生成されるSVGデータに含めるための `Graph` のプロパティ `publishOptionalData` が有効になります。
 
