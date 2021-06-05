@@ -39,7 +39,7 @@ $ curl -X PUT https://pixe.la/v1/users/a-know -H 'X-USER-TOKEN:yourtoken' -d '{"
   - `aboutURL`
   - プロフィールページのPV数の推移グラフ
   - 投稿Pixel数の推移グラフ
-- [Retina](https://docs.pixe.la/entry/get-a-retina) が表示可能になります。
+- すべての期間で [Retina](https://docs.pixe.la/entry/get-a-retina) が表示可能になります。
   - Retinaは以下のページ内ツールチップでも表示されます。
       - [ユーザープロフィールページ](https://docs.pixe.la/entry/get-profile)
       - [各グラフの詳細ページ](https://docs.pixe.la/entry/get-graph-html)
