@@ -41,7 +41,7 @@ As of 2021-05-17, the features available only to users with a valid `thanks-code
   - `aboutURL`
   - Page View transition graph about your profile page
   - Transition graph of posted Pixel
-- [Retina](https://docs.pixe.la/entry/get-a-retina) will be available for display.
+- [Retina](https://docs.pixe.la/entry/get-a-retina) will be available for display in all periods.
   - Retina is also shown in the following in-page tooltips.
       - [User profile page](https://docs.pixe.la/entry/get-profile)
       - [Detail page of each graph](https://docs.pixe.la/entry/get-graph-html)
