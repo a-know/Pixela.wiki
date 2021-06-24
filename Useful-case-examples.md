@@ -51,6 +51,7 @@ If you publish blog etc. about your use-case, please contact [@a_know](https://t
 - [in Japanese][歩いて草を生やす。健康へのモチベーションを維持する連携フローを作った - Google Fit・Google Apps Script・Google Sheets・Pixela](https://qiita.com/e99h2121/items/e5fa65e886706fa680d2)
 - [in Japanese] [Twitterで投稿した勉強記録をPixelaで可視化](https://qiita.com/box16/items/372c84affe4c36c34d19)
 - [in Japanese] [GCPのCloud WorkflowsとCloud SchedulerでTogglの前日読書時間を自動でPixelaに記録する](https://swfz.hatenablog.com/entry/2021/04/21/201050)
+- [in Japanese] [Denoで10年間の過去ツイートをPixelaグラフに取り込む](https://zenn.dev/kawarimidoll/articles/a29cc0155a2894)
 
 ## Management
 - [in Japanese] [TerraformでPixelaのグラフを宣言できるProviderを作った](https://budougumi0617.github.io/2020/12/11/terraform_provider_pixela/)
