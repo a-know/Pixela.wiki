@@ -18,6 +18,7 @@ If you create a new library, please contact [@a_know](https://twitter.com/a_know
 - [actions-museum/action-pixela](https://github.com/actions-museum/action-pixela)
     - [https://github.com/marketplace/actions/action-pixela](https://github.com/marketplace/actions/action-pixela)
 - [ryosms/pixela-webhook-action](https://github.com/marketplace/actions/pixela-webhook-action)
+- [kikuzo/notion-fetch](https://github.com/kikuzo/notion-fetch)
 
 ## Other app
 - [jagijagijag1/pixela-dashboard](https://github.com/jagijagijag1/pixela-dashboard)
