@@ -54,6 +54,7 @@ If you publish blog etc. about your use-case, please contact [@a_know](https://t
 - [in Japanese] [GCPのCloud WorkflowsとCloud SchedulerでTogglの前日読書時間を自動でPixelaに記録する](https://swfz.hatenablog.com/entry/2021/04/21/201050)
 - [in Japanese] [Denoで10年間の過去ツイートをPixelaグラフに取り込む](https://zenn.dev/kawarimidoll/articles/a29cc0155a2894)
 - [in Japanese] [IFTTTでツイートをPixelaに反映させる](https://zenn.dev/kawarimidoll/articles/223b86334c8b1d)
+- [in Japanese] [Kibela の活用状況を Pixela で可視化してみた - Gaiax Engineers' Blog](https://gaiax.hatenablog.com/entry/kibela-and-pixela-integration)
 
 ## Management
 - [in Japanese] [TerraformでPixelaのグラフを宣言できるProviderを作った](https://budougumi0617.github.io/2020/12/11/terraform_provider_pixela/)
