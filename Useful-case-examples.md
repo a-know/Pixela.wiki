@@ -55,7 +55,7 @@ If you publish blog etc. about your use-case, please contact [@a_know](https://t
 - [in Japanese] [Denoで10年間の過去ツイートをPixelaグラフに取り込む](https://zenn.dev/kawarimidoll/articles/a29cc0155a2894)
 - [in Japanese] [IFTTTでツイートをPixelaに反映させる](https://zenn.dev/kawarimidoll/articles/223b86334c8b1d)
 - [in Japanese] [Kibela の活用状況を Pixela で可視化してみた - Gaiax Engineers' Blog](https://gaiax.hatenablog.com/entry/kibela-and-pixela-integration)
-- [in Japanese][2021年でも最強IoT物理ボタンなAmazonDashButtonで遊ぼう 〜セットアップ方法と、Pixela APIを叩く実例〜](https://qiita.com/watahari/items/968e1898ec8ff257e16e)
+- [in Japanese] [2021年でも最強IoT物理ボタンなAmazonDashButtonで遊ぼう 〜セットアップ方法と、Pixela APIを叩く実例〜](https://qiita.com/watahari/items/968e1898ec8ff257e16e)
 
 ## Management
 - [in Japanese] [TerraformでPixelaのグラフを宣言できるProviderを作った](https://budougumi0617.github.io/2020/12/11/terraform_provider_pixela/)
