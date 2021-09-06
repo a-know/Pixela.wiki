@@ -26,6 +26,7 @@ If you create a new library, please contact [@a_know](https://twitter.com/a_know
 - [makowis/pixela-gui](https://github.com/makowis/pixela-gui)
 - [ryosms/pixela2img](https://github.com/ryosms/pixela2img)
 - [ryosms/pixela-health](https://github.com/ryosms/pixela-health)
+- [zaki-yama/pixela-api-playground](https://github.com/zaki-yama/pixela-api-playground)
 
 ## Libraries
 - [mattn/vim-pixela](https://github.com/mattn/vim-pixela)
