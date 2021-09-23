@@ -29,7 +29,7 @@ $ curl -X PUT https://pixe.la/v1/users/a-know -H 'X-USER-TOKEN:yourtoken' -d '{"
 ```
 
 ## 利用可能になる限定機能はどのようなものですか？
-2021-05-16 時点で、有効な `thanks-code` が設定されているユーザーだけが利用可能な機能は、以下の通りです。
+2021-09-23 時点で、有効な `thanks-code` が設定されているユーザーだけが利用可能な機能は、以下の通りです。
 
 - 以下のページにおいて、Pixela Supporter であることを示すバッジが表示されます。
   - [各グラフの詳細ページ](https://docs.pixe.la/entry/get-graph-html)
@@ -48,6 +48,7 @@ $ curl -X PUT https://pixe.la/v1/users/a-know -H 'X-USER-TOKEN:yourtoken' -d '{"
 - [ユーザープロフィールページ](https://docs.pixe.la/entry/get-profile)に任意のグラフを表示させなくするためのパラメータである、`Graph` の `isSecret` が有効になります。
   - この機能を利用するためには、あらかじめ[グラフ定義を更新](https://docs.pixe.la/entry/put-graph)し、`isSecret` に `true` を設定しておく必要があります。
 - 各 Pixel の `optionalData` を生成されるSVGデータに含めるための `Graph` のプロパティ `publishOptionalData` が有効になります。
+- 各グラフを表示する（ `GET` する）だけでその日の値を increment / decrement することができる `Graph` のプロパティ `selfSufficient` が有効になります。
 
 ## ご注意いただきたいこと
 Patreonによる支援登録は、あくまで開発チームに対する支援であることをご理解ください。`thanks-code` そのもの、および `thanks-code` を Pixela で利用することによりあなたが得られるアドバンテージは、あくまでボーナスであることを理解してください。これらのことに同意ができる人だけがパトロンになっていただけたらと思います。
