@@ -50,6 +50,7 @@ As of 2021-05-17, the features available only to users with a valid `thanks-code
 - The `isSecret` property of `Graph` is available, which is a parameter to turn off the display of graph on the [user's profile page](https://docs.pixe.la/entry/get-profile).
   - In order to use this feature, you need to [update the graph definition](https://docs.pixe.la/entry/put-graph) beforehand and set `isSecret` to `true`.
 - The `Graph` property `publishOptionalData` to include the `optionalData` of each Pixel in the generated SVG data is enabled.
+- Enables the `selfSufficient` property of `Graph` , which allows you to increment / decrement the quantity of the day just by displaying (`GET`) each graph.
 
 ## Notice
 Please understand that it is only support for the development team.
