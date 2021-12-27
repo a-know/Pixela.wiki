@@ -120,9 +120,10 @@ Changes to these Terms shall take effect immediately after the change. When usin
 The user can not transfer the rights status or obligation under the Terms of use contract or this Terms to a third party or provide it as collateral without prior consent of the Service Provider.
 
 ## Article 14 (Governing Law and Jurisdiction / Language)
-These Terms of Use shall be governed by the laws of Japan, and all the disputes in relation thereto shall be submitted to the exclusive agreed jurisdiction of the Tokyo District Court.
+These Terms of Use shall be governed by the laws of Japan, and all the disputes in relation thereto shall be submitted to the exclusive agreed jurisdiction of the Okayama District Court.
 The original text of these Terms of Use are in Japanese. Translations in other languages are provided solely for the convenience of the User and only Japanese version shall be legally binding between the User and the Service Provider.
 
 ## Records
+- Updated on Dec 27, 2021
 - Updated on Nov 15, 2018
 - Established on Oct 14, 2018
