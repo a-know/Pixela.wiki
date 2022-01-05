@@ -87,6 +87,7 @@ If you publish blog etc. about your use-case, please contact [@a_know](https://t
 - [in Japanese] [Roomba で掃除が完了したら IFTTT 経由で Pixe.la で草を生やす](https://blog.chaspy.me/entry/2021/03/22/120000)
 - [in Japanese] [Pixelaに体重を記録して丸9ヶ月経ったので可視化してみる](https://ryosms.livedoor.blog/archives/9674237.html)
 - [in Japanese] [pixe.laの草グラフをNotionに貼り付ける方法](https://qiita.com/kikuzo/items/fdd63dbdaabc89854930)
+- [in Japanese] [PixelaのグラフをGatsby製のブログに埋め込む](https://swfz.hatenablog.com/entry/2021/10/15/024551)
 
 ## Visualization theme
 - [in Japanese] [Pixela で KUSO を生やす](https://blog.hotolab.net/entry/pixela-poo)
