@@ -31,9 +31,12 @@ $ curl -X PUT https://pixe.la/v1/users/a-know -H 'X-USER-TOKEN:yourtoken' -d '{"
 ```
 
 ## What kind of limited features are available?
-As of 2021-09-23, the features available only to users with a valid `thanks-code` are:
+As of 2022-02-21, the features available only to users with a valid `thanks-code` are:
 
 - On the following page, you will show a badge indicating that you are a Pixela Supporter.
+  - [Detail page of each graph](https://docs.pixe.la/entry/get-graph-html)
+  - [User profile page](https://docs.pixe.la/entry/get-profile)
+- On the following page, you can hide ads.
   - [Detail page of each graph](https://docs.pixe.la/entry/get-graph-html)
   - [User profile page](https://docs.pixe.la/entry/get-profile)
 - On the [User profile page](https://docs.pixe.la/entry/get-profile), information will be displayed on the following pages:
