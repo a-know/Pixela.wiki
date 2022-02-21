@@ -29,9 +29,12 @@ $ curl -X PUT https://pixe.la/v1/users/a-know -H 'X-USER-TOKEN:yourtoken' -d '{"
 ```
 
 ## 利用可能になる限定機能はどのようなものですか？
-2021-09-23 時点で、有効な `thanks-code` が設定されているユーザーだけが利用可能な機能は、以下の通りです。
+2022-02-21 時点で、有効な `thanks-code` が設定されているユーザーだけが利用可能な機能は、以下の通りです。
 
 - 以下のページにおいて、Pixela Supporter であることを示すバッジが表示されます。
+  - [各グラフの詳細ページ](https://docs.pixe.la/entry/get-graph-html)
+  - [ユーザープロフィールページ](https://docs.pixe.la/entry/get-profile)
+- 以下のページにおいて、広告が非表示になります。
   - [各グラフの詳細ページ](https://docs.pixe.la/entry/get-graph-html)
   - [ユーザープロフィールページ](https://docs.pixe.la/entry/get-profile)
 - [ユーザープロフィールページ](https://docs.pixe.la/entry/get-profile) において、以下の情報が表示されるようになります。
