@@ -58,6 +58,7 @@ If you publish blog etc. about your use-case, please contact [@a_know](https://t
 - [in Japanese] [2021年でも最強IoT物理ボタンなAmazonDashButtonで遊ぼう 〜セットアップ方法と、Pixela APIを叩く実例〜](https://qiita.com/watahari/items/968e1898ec8ff257e16e)
 - [in Japanese] [Pixelaで水を飲むのを習慣化する](https://blog.jicoman.info/2022/02/count-water-cups-by-pixela/)
 - [in Japanese] [PixelaとiPhoneのショートカットアプリを使って寝坊時間の草を生やす方法](https://note.com/deer_naranara/n/n712e1dfb704c)
+- [in Japanese] [最近 Fitbit つけて散歩してるので CircleCI + Pixela で見えるようにしてみた](https://bufferings.hatenablog.com/entry/2022/02/27/150342)
 
 ## Management
 - [in Japanese] [TerraformでPixelaのグラフを宣言できるProviderを作った](https://budougumi0617.github.io/2020/12/11/terraform_provider_pixela/)
