@@ -8,6 +8,7 @@ If you publish blog etc. about your use-case, please contact [@a_know](https://t
 - [How Pixela Manages](https://www.notion.so/How-Pixela-Manages-8a72e958c0b6411485bd064a953b1e01)
 - [in Japanese] [Pixelaで何でも草を生やす](https://qiita.com/e99h2121/items/59a80db4b107c76a3ff1)
 - [in Japanese][Pixelaを今更使い始めた](https://stefafafan.hatenablog.com/entry/2021/07/26/182951)
+- [in Japanese][息子をハグした回数を Pixela API で見える化してみた](https://www.yokoyan.net/entry/2022/03/17/130815)
 
 ## Posting method
 - [in Japanese] [Pixela で飲酒杯数を草を生やして記録する (Android のウィジェットボタンをタップして) - あじーん-0.0.2-SNAPSHOT](http://nishikawasasaki.hatenablog.com/entry/2018/10/15/172832)
