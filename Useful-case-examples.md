@@ -60,6 +60,7 @@ If you publish blog etc. about your use-case, please contact [@a_know](https://t
 - [in Japanese] [Pixelaで水を飲むのを習慣化する](https://blog.jicoman.info/2022/02/count-water-cups-by-pixela/)
 - [in Japanese] [PixelaとiPhoneのショートカットアプリを使って寝坊時間の草を生やす方法](https://note.com/deer_naranara/n/n712e1dfb704c)
 - [in Japanese] [最近 Fitbit つけて散歩してるので CircleCI + Pixela で見えるようにしてみた](https://bufferings.hatenablog.com/entry/2022/02/27/150342)
+- [in Japanese] [Fitbit Web API + pixela で歩数を可視化するぞー (ローカル実行編)](https://anniewillescape.hatenablog.com/entry/2022/04/10/151403)
 
 ## Management
 - [in Japanese] [TerraformでPixelaのグラフを宣言できるProviderを作った](https://budougumi0617.github.io/2020/12/11/terraform_provider_pixela/)
