@@ -23,6 +23,9 @@ If you create a new library, please contact [@a_know](https://twitter.com/a_know
 - [ryosms/pixela-webhook-action](https://github.com/marketplace/actions/pixela-webhook-action)
 - [kikuzo/notion-fetch](https://github.com/kikuzo/notion-fetch)
 
+## Hubitat driver
+- [Pixela driver](https://github.com/luarmr/hubitat/tree/main/drivers/pixela_driver)
+
 ## Other app
 - [jagijagijag1/pixela-dashboard](https://github.com/jagijagijag1/pixela-dashboard)
 - [ryosms/pixela-marquee](https://github.com/ryosms/pixela-marquee)
