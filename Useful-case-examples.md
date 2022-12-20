@@ -125,3 +125,4 @@ If you publish blog etc. about your use-case, please contact [@a_know](https://t
 - [in Japanese] [ワークアウトしたら Pixela に草を生やす PWA](https://blog.kondoumh.com/entry/2021/01/11/180902)
 - [in Japanese] [家の電力使用量を計測・記録しはじめた](https://blog.a-know.me/entry/2021/01/13/231836)
 - [Driver for Pixela](https://community.hubitat.com/t/driver-for-pixela/104735)
+- [in Japanese] [PixelaでIIJmioのデータ残量を可視化する](https://qiita.com/oohira/items/4d3b3130b04d68531853)
