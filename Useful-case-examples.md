@@ -74,6 +74,7 @@ If you publish blog etc. about your use-case, please contact [@a_know](https://t
 - [in Japanese] [【look-pixela】草をはやせるAPIのPixelaをシェア出来るサービスを作った](https://blog.zoe.tools/entry/2018/11/15/205811)
 - [in Japanese] [はてなブログに Pixela グラフを埋め込んで、さらにツールチップを表示させる方法](https://blog.a-know.me/entry/2018/11/20/220257)
 - [in Japanese] [pixela2imgを公開した](http://ryosms.livedoor.blog/archives/9246987.html)
+- [Adding a Pixela graph to your home screen as an iOS widget](https://help.pixe.la/en/blog/graph-as-ios-widget)
 
 ## Collaboration
 - [in Japanese] [Pixela のグラフを Redash で可視化する - ariarijp’s blog](http://ariarijp.hatenablog.com/entry/2018/10/15/134733)
