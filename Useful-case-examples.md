@@ -63,6 +63,7 @@ If you publish blog etc. about your use-case, please contact [@a_know](https://t
 - [in Japanese] [最近 Fitbit つけて散歩してるので CircleCI + Pixela で見えるようにしてみた](https://bufferings.hatenablog.com/entry/2022/02/27/150342)
 - [in Japanese] [Fitbit Web API + pixela で歩数を可視化するぞー (ローカル実行編)](https://anniewillescape.hatenablog.com/entry/2022/04/10/151403)
 - [in Japanese] [Oura Ringの歩数データをGitHub ActionsでPixelaに記録する](https://mom0tomo.github.io/post/record_oura_ring_data_in_pixela/)
+- [Linking Pixela with Counter Widget (iOS App)](https://help.pixe.la/en/blog/use-pixela-via-widget)
 
 ## Management
 - [in Japanese] [TerraformでPixelaのグラフを宣言できるProviderを作った](https://budougumi0617.github.io/2020/12/11/terraform_provider_pixela/)
