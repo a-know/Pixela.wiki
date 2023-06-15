@@ -10,6 +10,7 @@ If you publish blog etc. about your use-case, please contact [@a_know](https://t
 - [in Japanese] [Pixelaを今更使い始めた](https://stefafafan.hatenablog.com/entry/2021/07/26/182951)
 - [in Japanese] [息子をハグした回数を Pixela API で見える化してみた](https://www.yokoyan.net/entry/2022/03/17/130815)
 - [in Japanese] [DAY37 pixelaというAPIを使ってログアプリを作る！アカウント登録〜ログ記録まで](https://go-python.hatenablog.com/entry/2022/08/10/001415)
+- [Visualizing Coding Hours with Pixe.la: A Journey Through 100 Days of Code](https://medium.com/@raimoncoding/visualizing-coding-hours-with-pixe-la-a-journey-through-100-days-of-code-8e7e4c24b5d)
 
 ## Posting method
 - [in Japanese] [Pixela で飲酒杯数を草を生やして記録する (Android のウィジェットボタンをタップして) - あじーん-0.0.2-SNAPSHOT](http://nishikawasasaki.hatenablog.com/entry/2018/10/15/172832)
