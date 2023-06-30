@@ -57,3 +57,4 @@ If you create a new library, please contact [@a_know](https://twitter.com/a_know
 - [Econa77/Pixela.swift](https://github.com/Econa77/Pixela.swift)
 - [ebc-2in2crc/pixela4go](https://github.com/ebc-2in2crc/pixela4go)
 - [Terraform Pixela Provider](https://registry.terraform.io/providers/budougumi0617/pixela/latest/docs)
+- [bsky-post-counter](https://github.com/ryosms/bsky-post-counter)
