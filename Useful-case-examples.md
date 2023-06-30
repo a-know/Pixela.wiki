@@ -131,3 +131,4 @@ If you publish blog etc. about your use-case, please contact [@a_know](https://t
 - :us: [Driver for Pixela](https://community.hubitat.com/t/driver-for-pixela/104735)
 - :jp: [PixelaでIIJmioのデータ残量を可視化する](https://qiita.com/oohira/items/4d3b3130b04d68531853)
 - :jp: [Pixelaで撮った写真の枚数を可視化する](https://scrapbox.io/nabe-yu/Pixela%E3%81%A7%E6%92%AE%E3%81%A3%E3%81%9F%E5%86%99%E7%9C%9F%E3%81%AE%E6%9E%9A%E6%95%B0%E3%82%92%E5%8F%AF%E8%A6%96%E5%8C%96%E3%81%99%E3%82%8B)
+- :jp: [Blueskyへの投稿数をPixelaで集計してる話](https://ryosms.livedoor.blog/archives/10066432.html)
