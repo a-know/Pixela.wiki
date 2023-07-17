@@ -26,6 +26,9 @@ If you create a new library, please contact [@a_know](https://twitter.com/a_know
 ## Hubitat driver
 - [Pixela driver](https://github.com/luarmr/hubitat/tree/main/drivers/pixela_driver)
 
+## Connector for Microsoft Power Automate, Microsoft Power Apps, and Azure Logic Apps
+- [Pixela (Independent Publisher) (Preview)](https://learn.microsoft.com/en-us/connectors/pixelaip/)
+
 ## Other app
 - [jagijagijag1/pixela-dashboard](https://github.com/jagijagijag1/pixela-dashboard)
 - [ryosms/pixela-marquee](https://github.com/ryosms/pixela-marquee)
