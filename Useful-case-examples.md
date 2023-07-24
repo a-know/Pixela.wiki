@@ -67,6 +67,7 @@ If you publish blog etc. about your use-case, please contact [@a_know](https://t
 - :jp: [Fitbit Web API + pixela で歩数を可視化するぞー (ローカル実行編)](https://anniewillescape.hatenablog.com/entry/2022/04/10/151403)
 - :jp: [Oura Ringの歩数データをGitHub ActionsでPixelaに記録する](https://mom0tomo.github.io/post/record_oura_ring_data_in_pixela/)
 - :us: [Linking Pixela with Counter Widget (iOS App)](https://help.pixe.la/en/blog/use-pixela-via-widget)
+- :jp: [LINE Bot + Pixela で日々の活動を見える化した話](https://daichan4649.hatenablog.jp/entry/2023/07/23)
 
 ## Management
 - :jp: [TerraformでPixelaのグラフを宣言できるProviderを作った](https://budougumi0617.github.io/2020/12/11/terraform_provider_pixela/)
