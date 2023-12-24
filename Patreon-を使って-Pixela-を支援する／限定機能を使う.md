@@ -29,8 +29,10 @@ $ curl -X PUT https://pixe.la/v1/users/a-know -H 'X-USER-TOKEN:yourtoken' -d '{"
 ```
 
 ## 利用可能になる限定機能はどのようなものですか？
-2022-07-25 時点で、有効な `thanks-code` が設定されているユーザーだけが利用可能な機能は、以下の通りです。
+2023-12-24 時点で、有効な `thanks-code` が設定されているユーザーだけが利用可能な機能は、以下の通りです。
 
+- 以下のAPIが利用可能になります。
+  - [POST /v1/users/\<username\>/graphs/\<graphID\>/pixels](https://pixela-docs.hatenablog.com/entry/batch-post-pixels)
 - 以下のページにおいて、Pixela Supporter であることを示すバッジが表示されます。
   - [各グラフの詳細ページ](https://docs.pixe.la/entry/get-graph-html)
   - [ユーザープロフィールページ](https://docs.pixe.la/entry/get-profile)
