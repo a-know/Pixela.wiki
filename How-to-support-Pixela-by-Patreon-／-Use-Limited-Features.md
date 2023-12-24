@@ -31,8 +31,10 @@ $ curl -X PUT https://pixe.la/v1/users/a-know -H 'X-USER-TOKEN:yourtoken' -d '{"
 ```
 
 ## What kind of limited features are available?
-As of 2022-07-25, the features available only to users with a valid `thanks-code` are:
+As of 2023-12-24, the features available only to users with a valid `thanks-code` are:
 
+- Following API will be available:
+  - [POST /v1/users/\<username\>/graphs/\<graphID\>/pixels](https://pixela-docs.hatenablog.com/entry/batch-post-pixels)
 - On the following page, you will show a badge indicating that you are a Pixela Supporter.
   - [Detail page of each graph](https://docs.pixe.la/entry/get-graph-html)
   - [User profile page](https://docs.pixe.la/entry/get-profile)
