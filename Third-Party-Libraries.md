@@ -11,6 +11,7 @@ If you create a new library, please contact [@a_know](https://twitter.com/a_know
 ## CLI Tool
 - [a-know/pi](https://github.com/a-know/pi)
 - [ebc-2in2crc/pa](https://github.com/ebc-2in2crc/pa)
+- [mejxe/habitcli](https://github.com/mejxe/habitcli)
 
 ## CircleCI Orbs
 - [bufferings/pixela](https://circleci.com/developer/orbs/orb/bufferings/pixela)
