@@ -37,6 +37,7 @@ If you create a new library, please contact [@a_know](https://twitter.com/a_know
 - [ryosms/pixela2img](https://github.com/ryosms/pixela2img)
 - [ryosms/pixela-health](https://github.com/ryosms/pixela-health)
 - [zaki-yama/pixela-api-playground](https://github.com/zaki-yama/pixela-api-playground)
+- [mejxe/HabitButton2-0](https://github.com/mejxe/HabitButton2-0)
 
 ## Libraries
 - [mattn/vim-pixela](https://github.com/mattn/vim-pixela)
