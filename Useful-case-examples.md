@@ -70,6 +70,10 @@ If you publish blog etc. about your use-case, please contact [@a_know](https://t
 - :jp: [LINE Bot + Pixela で日々の活動を見える化した話](https://daichan4649.hatenablog.jp/entry/2023/07/23)
 - :jp: [VSCode で ファイルを保存するたびに Pixela のグラフをインクリメント（草を生やす）](https://yamnor.me/2024-05-02-1051/)
 
+## with AI
+- :jp: [Pixela を使って日々の Claude Code の利用状況を可視化する](https://zenn.dev/rakuten_tech/articles/claude-code-with-pixela)
+- :jp: [Pixela MCP を使ってエージェントの働きぶりを自ら計測・記録させる](https://blog.a-know.me/entry/2025/09/01/211831)
+
 ## Management
 - :jp: [TerraformでPixelaのグラフを宣言できるProviderを作った](https://budougumi0617.github.io/2020/12/11/terraform_provider_pixela/)
 
