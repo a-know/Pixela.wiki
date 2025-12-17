@@ -106,6 +106,7 @@ If you publish blog etc. about your use-case, please contact [@a_know](https://t
 - :jp: [Pixelaに体重を記録して丸9ヶ月経ったので可視化してみる](https://ryosms.livedoor.blog/archives/9674237.html)
 - :jp: [pixe.laの草グラフをNotionに貼り付ける方法](https://qiita.com/kikuzo/items/fdd63dbdaabc89854930)
 - :jp: [PixelaのグラフをGatsby製のブログに埋め込む](https://swfz.hatenablog.com/entry/2021/10/15/024551)
+- :jp: [[毎日の記録をショートカットアプリでGoogleカレンダーに登録してPixelaで可視化する](https://tameshitemita.blog/entry/2025/12/17/091718)](https://tameshitemita.blog/entry/2025/12/17/091718)
 
 ## Visualization theme
 - :jp: [Pixela で KUSO を生やす](https://blog.hotolab.net/entry/pixela-poo)
