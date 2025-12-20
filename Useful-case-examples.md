@@ -85,6 +85,7 @@ If you publish blog etc. about your use-case, please contact [@a_know](https://t
 - :jp: [はてなブログに Pixela グラフを埋め込んで、さらにツールチップを表示させる方法](https://blog.a-know.me/entry/2018/11/20/220257)
 - :jp: [pixela2imgを公開した](http://ryosms.livedoor.blog/archives/9246987.html)
 - :us: [Adding a Pixela graph to your home screen as an iOS widget](https://help.pixe.la/en/blog/graph-as-ios-widget)
+- :jp: [Pixelaのグラフをサーマルプリンタから印刷する](https://tameshitemita.blog/entry/2025/12/18/094932)
 
 ## Collaboration
 - :jp: [Pixela のグラフを Redash で可視化する - ariarijp’s blog](http://ariarijp.hatenablog.com/entry/2018/10/15/134733)
